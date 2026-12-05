@@ -1,0 +1,45 @@
+# Python bytecode and tooling caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and build artifacts
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Downloaded or generated research artifacts
+data/raw/**
+data/interim/**
+data/processed/**
+data/cache/**
+figures/**
+results/**
+reports/generated/**
+
+# Preserve directory placeholders
+!data/**/.gitkeep
+!figures/.gitkeep
+!results/.gitkeep
+!reports/generated/.gitkeep
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
