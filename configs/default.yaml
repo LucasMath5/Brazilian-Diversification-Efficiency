@@ -1,0 +1,15 @@
+start_date: 2010-01-01
+end_date: 2025-12-31
+# Example using a fixed snapshot of current constituents. Applying it to the
+# historical period can introduce survivorship and look-ahead bias.
+equity_universe: ibovespa_current
+portfolio_sizes: [1, 2, 3, 5, 10, 15, 20, 30, 40, 50]
+n_simulations: 10000
+random_seed: 20250308
+risk_confidence_levels: [0.95, 0.99]
+rolling_window_sizes: [126, 252, 504]
+rebalancing_frequency: quarterly
+annualization_factor: 252
+minimum_liquidity: 1000000.0
+missing_data_threshold: 0.05
+transaction_cost_bps: 10.0
