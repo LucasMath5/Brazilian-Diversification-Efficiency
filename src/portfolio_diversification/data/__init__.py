@@ -1,5 +1,14 @@
 """Market-data and equity-universe infrastructure."""
 
+from portfolio_diversification.data.market import (
+    LocalMarketDataProvider,
+    MarketDataBundle,
+    MarketDataError,
+    MarketDataProvider,
+    MarketDataRequest,
+    YahooFinanceProvider,
+)
+
 from portfolio_diversification.data.universe import (
     MembershipBasis,
     Security,
@@ -9,9 +18,15 @@ from portfolio_diversification.data.universe import (
 )
 
 __all__ = [
+    "LocalMarketDataProvider",
+    "MarketDataBundle",
+    "MarketDataError",
+    "MarketDataProvider",
+    "MarketDataRequest",
     "MembershipBasis",
     "Security",
     "Universe",
     "UniverseKind",
+    "YahooFinanceProvider",
     "load_universe_csv",
 ]
