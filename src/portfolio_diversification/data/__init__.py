@@ -1,5 +1,6 @@
 """Market-data and equity-universe infrastructure."""
 
+from portfolio_diversification.data.cache import CacheError, MarketDataCache
 from portfolio_diversification.data.market import (
     LocalMarketDataProvider,
     MarketDataBundle,
@@ -18,8 +19,10 @@ from portfolio_diversification.data.universe import (
 )
 
 __all__ = [
+    "CacheError",
     "LocalMarketDataProvider",
     "MarketDataBundle",
+    "MarketDataCache",
     "MarketDataError",
     "MarketDataProvider",
     "MarketDataRequest",

@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import re
 from collections.abc import Callable
 from dataclasses import dataclass, field
@@ -86,6 +87,17 @@ class LocalMarketDataProvider:
     @property
     def name(self) -> str:
         return "local"
+
+    @property
+    def cache_source(self) -> dict[str, str]:
+        """Identify the local dataset by its absolute path and content digest."""
+        path = self.path.resolve()
+        try:
+            with path.open("rb") as handle:
+                digest = hashlib.file_digest(handle, "sha256").hexdigest()
+        except OSError as exc:
+            raise MarketDataError(f"cannot read local market-data file: {path}") from exc
+        return {"path": str(path), "sha256": digest}
 
     def fetch(self, request: MarketDataRequest) -> MarketDataBundle:
         frame = self._read()
