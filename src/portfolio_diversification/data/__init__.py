@@ -9,6 +9,13 @@ from portfolio_diversification.data.market import (
     MarketDataRequest,
     YahooFinanceProvider,
 )
+from portfolio_diversification.data.quality import (
+    DataQualityError,
+    DataQualityReport,
+    PreprocessingResult,
+    TickerQuality,
+    validate_and_preprocess,
+)
 
 from portfolio_diversification.data.universe import (
     MembershipBasis,
@@ -20,6 +27,8 @@ from portfolio_diversification.data.universe import (
 
 __all__ = [
     "CacheError",
+    "DataQualityError",
+    "DataQualityReport",
     "LocalMarketDataProvider",
     "MarketDataBundle",
     "MarketDataCache",
@@ -27,9 +36,12 @@ __all__ = [
     "MarketDataProvider",
     "MarketDataRequest",
     "MembershipBasis",
+    "PreprocessingResult",
     "Security",
+    "TickerQuality",
     "Universe",
     "UniverseKind",
     "YahooFinanceProvider",
     "load_universe_csv",
+    "validate_and_preprocess",
 ]
