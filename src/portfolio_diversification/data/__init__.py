@@ -16,7 +16,13 @@ from portfolio_diversification.data.quality import (
     TickerQuality,
     validate_and_preprocess,
 )
-
+from portfolio_diversification.data.returns import (
+    annualized_returns,
+    benchmark_relative_returns,
+    cumulative_returns,
+    log_returns,
+    simple_returns,
+)
 from portfolio_diversification.data.universe import (
     MembershipBasis,
     Security,
@@ -42,6 +48,11 @@ __all__ = [
     "Universe",
     "UniverseKind",
     "YahooFinanceProvider",
+    "annualized_returns",
+    "benchmark_relative_returns",
+    "cumulative_returns",
     "load_universe_csv",
+    "log_returns",
+    "simple_returns",
     "validate_and_preprocess",
 ]
